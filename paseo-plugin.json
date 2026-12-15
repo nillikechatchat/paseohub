@@ -1,0 +1,6 @@
+{
+  "id": "paseo-hub",
+  "name": "Paseo Hub",
+  "description": "Mission control for workspaces, agents, schedules, token activity, AI news, and optional host guard panels.",
+  "requirements": { "paseo": ">=0.9.2" }
+}
