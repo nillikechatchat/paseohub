@@ -2,13 +2,6 @@ name: Feature request
 description: Suggest a capability or a provider.
 labels: [enhancement]
 body:
-  - type: input
-    id: plugin
-    attributes:
-      label: Plugin
-      placeholder: paseo-hub / model-gateway / paseo-github
-    validations:
-      required: true
   - type: textarea
     id: problem
     attributes:
